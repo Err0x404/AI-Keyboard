@@ -1,4 +1,7 @@
-# AI Keyboard
+<img width="1000" alt="image" src="./Pictures/banner.jpg" />
+
+# AI Keyboard<img width="100" height="100" alt="image" src="./Pictures/Image_w3aatbw3aatbw3aa%20512x512.png" />
+
 > An Android input method that pairs an AI model with streamlined character and word selection to assist users with reference phrases across different scenarios.
 
 ## Open Source
